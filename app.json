@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Miolo",
+    "slug": "miolo-alpha",
+    "version": "0.3.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.miolo.alpha",
+      "infoPlist": {
+        "NSCalendarsFullAccessUsageDescription": "Consultar compromissos dos calendários escolhidos no celular."
+      }
+    },
+    "android": {
+      "package": "app.miolo.alpha",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-notifications",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Permitir que o Miolo consulte seus compromissos."
+        }
+      ],
+      "expo-font",
+      "expo-sharing",
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e3995b3f-915b-45e1-8f2c-bbd39e6bb6a9"
+      }
+    },
+    "owner": "tmaeeel"
+  }
+}

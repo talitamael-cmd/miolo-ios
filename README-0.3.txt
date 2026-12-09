@@ -1,0 +1,3 @@
+Miolo 0.3 Alpha - etapa de compilacao nativa
+Preserva o projeto EAS, fontes e banco de dados. Animacao inicial parcial (simbolo e marca, sem piscar nem entrada individual das letras). Selecao de calendarios e mensagens de permissao. API de calendario ainda precisa ser validada em build nativo SDK 58. Alarmes reais nao implementados; sino continua sendo notificacao local.
+Windows: extraia em pasta separada, abra no VS Code, npm.cmd ci, npx.cmd expo-doctor, npm.cmd test. Para APK de teste: eas.cmd build --platform android --profile preview. iOS exige credenciais Apple e registro do dispositivo para distribuicao interna. Nao publique antes dos testes.

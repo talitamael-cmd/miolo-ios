@@ -1,0 +1,1 @@
+export default {GunterzBold:require("./assets/Gunterz-Bold.otf"),GunterzMedium:require("./assets/Gunterz-Medium.otf"),PoppinsRegular:require("./assets/Poppins-Regular.ttf"),PoppinsMedium:require("./assets/Poppins-Medium.ttf")};
