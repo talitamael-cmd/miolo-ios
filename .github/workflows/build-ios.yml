@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   build-ios:
-    runs-on: macos-15-intel
+    runs-on: macos-26
     timeout-minutes: 45
 
     steps:
@@ -22,8 +22,11 @@ jobs:
           node-version: '24'
           cache: npm
 
-      - name: Check Xcode
-        run: xcodebuild -version
+      - name: Select and check Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+          xcodebuild -version
+          swift --version
 
       - name: Install dependencies
         run: npm ci
