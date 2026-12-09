@@ -6,7 +6,7 @@ import DateTimePicker from '@react-native-community/datetimepicker';
 import {Feather} from '@expo/vector-icons';
 import * as SQLite from 'expo-sqlite';
 import * as Notifications from 'expo-notifications';
-import * as Calendar from 'expo-calendar';
+import * as Calendar from 'expo-calendar/legacy';
 import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 import {File,Paths} from 'expo-file-system';
